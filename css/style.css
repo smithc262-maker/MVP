@@ -1,5 +1,5 @@
 header {
-  background-color: mistyrose;
+  background-color: rgb(234, 26, 26);
   text-align: center;
 }
 h3 {
@@ -7,7 +7,7 @@ h3 {
   text-align: center;
 }
 body {
-  background-color: f2f4f7;
+  background-color: rgb(234, 26, 26);
 }
 * {
   font-family: sans-serif;
